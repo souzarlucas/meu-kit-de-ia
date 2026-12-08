@@ -118,13 +118,13 @@ Antes de começar, mostre como pretende realizar essa tarefa.
 
 Antes de gerar o material, a IA apresentou um plano em 4 blocos para 60 minutos (conceito e regras oficiais em 15 min, exemplos executáveis e erros comuns em 15 min, prática guiada sem gabarito em 25 min e resumo de revisão em 5 min) e listou explicitamente as ações que dependiam da minha aprovação. Conferi se o escopo, o tempo, a separação entre fatos da documentação e sugestões didáticas e o bloqueio de gabarito estavam alinhados com o que eu precisava; como tudo atendeu aos limites definidos, aprovei o plano para iniciar a execução.
 
-<!-- Cole aqui o print do Plano da IA usando Ctrl+V no editor do GitHub -->
+![Plano da IA](assets/plano-da-ia.jpg)
 
 ### O Resultado
 
 A IA gerou a sessão completa sobre listas e laços `for` em Python 3 seguindo exatamente os 4 blocos aprovados: separou os fatos da documentação oficial das sugestões didáticas, trouxe links para `docs.python.org/pt-br/3/`, entregou 2 exemplos curtos executáveis, listou 3 erros comuns de iniciantes, propôs 3 exercícios progressivos sem antecipar o gabarito e fechou com um resumo de 5 tópicos. Antes de usar nas minhas anotações, conferi o material com o checklist Pare, Confira, Use, verificando os conceitos na documentação oficial, validando os exemplos em Python 3 e confirmando que nenhum dado pessoal ou sensível foi incluído.
 
-<!-- Cole aqui o print do Resultado da IA usando Ctrl+V no editor do GitHub -->
+![Resultado da IA](assets/resultado-da-ia.jpg)
 
 ### Como Foi para Você
 
